@@ -1,12 +1,12 @@
 
 
-# 👋 Hello
+# Hello
 ### Who Am I?
 upcoming software dev looking to bring real-impacts onto the market. 
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Tech Stack & Tools
 
 <table>
   <tr>
@@ -56,7 +56,7 @@ upcoming software dev looking to bring real-impacts onto the market.
 </table>
 
 
-### 📫 Connect with Me
+### Connect with Me
 - 💼 **LinkedIn:** [Muhammad Daniel Shamshul Kamar](https://www.linkedin.com/in/muhammad-daniel-shamshul-kamar/) 
 - 📧 **Email:** [danielskmy90@gmail.com](mailto:danielskmy90@gmail.com)
 
